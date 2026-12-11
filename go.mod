@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/openzipkin/zipkin-go v0.4.3
-	github.com/palantir/witchcraft-go-error v1.52.0
+	github.com/palantir/witchcraft-go-error v1.53.0
 	github.com/stretchr/testify v1.12.1
 )
 
